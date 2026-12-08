@@ -19,14 +19,16 @@ These recomps keep their saves next to the game, so Ludusavi finds each one by i
 | Entry | Saves (inside the game folder) |
 |---|---|
 | inFAMOUS Second Son (Recomp) | `user/savedata` |
+| Jak 3 (OpenGOAL) | `%APPDATA%\OpenGOAL\jak3\saves` and `settings` (not in the game folder) |
 | Lost Odyssey (Recomp) | `save`, `profile`, `settings.ini` |
+| OpenGOAL Launcher | `%APPDATA%\OpenGOAL-Launcher\settings.json` (not in the game folder) |
 | Sly Cooper and the Thievius Raccoonus (Recomp) | `Saves` |
 | Super Mario Galaxy (Nebula) | `data/saves`, `data/config.ini` |
 | The Legend of Zelda: Ocarina of Time (Hookshot) | `user/save`, `hookshot_options.ini` |
 | The Legend of Zelda: Tears of the Kingdom (Recomp) | `profile/save`, `totk.ini` |
 | Xenoblade Chronicles 2 (Recomp) | `profile/save`, `xc2.ini` |
 
-All entries are Windows-only for now. OpenGOAL (Jak 1-3) isn't here because Ludusavi's main manifest already covers it.
+All entries are Windows-only for now, except Jak 3, which also has OpenGOAL's Linux and Flatpak paths. Jak 1 and Jak II aren't here because Ludusavi's main manifest already has them as "Jak and Daxter: The Precursor Legacy (OpenGOAL)" and "Jak II (OpenGOAL)". The OpenGOAL entries don't need the root from step 2.
 
 ## Known issues
 

@@ -10,6 +10,38 @@
         - save
       when:
         - os: windows
+"Jak 3 (OpenGOAL)":
+  files:
+    "<winAppData>/OpenGOAL/jak3/saves/<storeUserId>":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/OpenGOAL/jak3/settings":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<xdgConfig>/OpenGOAL/jak3/saves/<storeUserId>":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgConfig>/OpenGOAL/jak3/settings":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<home>/.var/app/dev.opengoal.OpenGOAL/config/OpenGOAL/jak3/saves/<storeUserId>":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.var/app/dev.opengoal.OpenGOAL/config/OpenGOAL/jak3/settings":
+      tags:
+        - config
+      when:
+        - os: linux
 "Lost Odyssey (Recomp)":
   installDir:
     "Lost Odyssey": {}
@@ -28,6 +60,13 @@
       when:
         - os: windows
     "<base>/settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+"OpenGOAL Launcher":
+  files:
+    "<winAppData>/OpenGOAL-Launcher/settings.json":
       tags:
         - config
       when:
