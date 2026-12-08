@@ -1,0 +1,118 @@
+---
+"inFAMOUS Second Son (Recomp)":
+  installDir:
+    "Infamous Second Son Recomp": {}
+    "inFAMOUS Second Son": {}
+    "iss_pc": {}
+  files:
+    "<base>/user/savedata":
+      tags:
+        - save
+      when:
+        - os: windows
+"Lost Odyssey (Recomp)":
+  installDir:
+    "Lost Odyssey": {}
+    "Lost Odyssey Recomp": {}
+    "LostOdysseyRecomp": {}
+    "Lost Oddysey": {}
+  files:
+    "<base>/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/profile":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+"Sly Cooper and the Thievius Raccoonus (Recomp)":
+  installDir:
+    "Sly Cooper 1": {}
+    "Sly Cooper": {}
+    "Sly Cooper and the Thievius Raccoonus": {}
+  files:
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+"Super Mario Galaxy (Nebula)":
+  installDir:
+    "Mario Galaxy Recomp": {}
+    "Super Mario Galaxy": {}
+    "Nebula": {}
+  files:
+    "<base>/data/saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/data/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+"The Legend of Zelda: Ocarina of Time (Hookshot)":
+  installDir:
+    "The Legend of Zelda Ocarina of Time": {}
+    "Hookshot": {}
+  files:
+    "<base>/user/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Hookshot/user/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Hookshot/hookshot_options.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/hookshot_options.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+"The Legend of Zelda: Tears of the Kingdom (Recomp)":
+  installDir:
+    "The Legend of Zelda Tears of the Kingdom": {}
+    "Tears of the Kingdom": {}
+    "TotK": {}
+    "TotK Recomp": {}
+  files:
+    "<base>/profile/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/totk.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+"Xenoblade Chronicles 2 (Recomp)":
+  installDir:
+    "Xenoblade Chronicles 2": {}
+    "XC2": {}
+  files:
+    "<base>/profile/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/xc2.ini":
+      tags:
+        - config
+      when:
+        - os: windows
